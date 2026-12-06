@@ -328,7 +328,7 @@ const STORIES: Story[] = [
   },
   {
     tag: "GAZA",
-    headline: "ISRAEL SAYS IT KILLED HAMAS MILITARY CHIEF",
+    headline: "ISRAEL SAYS HAMAS MILITARY CHIEF KILLED",
     caption: "The army reports the Hamas military chief killed in Gaza.",
     scene: sceneSkyline,
     accent: [96, 84, 70],
@@ -381,11 +381,11 @@ function main(): void {
   for (let i = 0; i < 3; i++)
     drawBlock(8 + i * (topW + 8), topY, topW, topH, STORIES[i]);
   // bottom row: two stories
-  const botY = 332, botH = 236, botW = 496;
+  const botY = 332, botH = 230, botW = 496;
   for (let i = 0; i < 2; i++)
     drawBlock(8 + i * (botW + 8), botY, botW, botH, STORIES[3 + i]);
   // footer
-  drawCentered(572, "FIVE STORIES FROM ONE DAY - 6 DECEMBER 2026", 1, GREY);
+  drawCentered(566, "FIVE STORIES FROM ONE DAY - 6 DECEMBER 2026", 1, GREY);
 
   const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output/entry.png";
   mkdirSync(outDir.endsWith(".png") ? outDir.slice(0, outDir.lastIndexOf("/")) : outDir, { recursive: true });
